@@ -39,3 +39,5 @@ else:
     print(f"Your electricity bill: {bill:,} riel.")
     print(f"USD: ${bill / 4100:.2f}")
     print("Thank You!!!\n")
+
+print("")

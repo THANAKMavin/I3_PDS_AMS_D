@@ -25,7 +25,7 @@ print("9875: digit sum=", digit_sum(9875), "| reverse=", reverse_number(9875), "
 
 # b Count how many palindrome there are from 10 to 999
 count = 0
-for n in range(10, 999):
+for n in range(10, 1000):
     palindrome = is_palindrome(n)
     if palindrome:
         count+=1

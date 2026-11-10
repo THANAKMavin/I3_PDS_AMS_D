@@ -3,7 +3,6 @@ print("\nProblem10\n")
 def is_prime(n):
     if n < 2:
         return False
-
     d = 2
     while d * d <= n:
         if n % d == 0:
@@ -12,7 +11,6 @@ def is_prime(n):
     return True
 
 numbers = [32, 2, 1, 92, 5, 11]
-
 for n in numbers:
     print(n, "->", is_prime(n))
 
@@ -26,7 +24,7 @@ count = 0
 for n in range(2, 100):
     if is_prime(n):
         count+=1
-
+        
 print("\nThe numbers of prime below 100:", count)
 
 # c
