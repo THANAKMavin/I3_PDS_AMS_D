@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 print("\nProblem8\n")
 
 # a
@@ -33,7 +33,7 @@ print(describe(3.14159, 2.71828, decimals=3, label="Constants"))
 print(describe())
 print(make_tag("Hello", color="red", size=14))
 print(square(9), is_adult(17), is_adult(21))
-=======
+
 print("\nProblem8\n")
 
 # a
@@ -68,5 +68,5 @@ print(describe(3.14159, 2.71828, decimals=3, label="Constants"))
 print(describe())
 print(make_tag("Hello", color="red", size=14))
 print(square(9), is_adult(17), is_adult(21))
->>>>>>> 47685c3ed1b75f33a350377b2132fd9a5cb95e00
+
 print("")

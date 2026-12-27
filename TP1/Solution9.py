@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 print("\nProblem9\n")
 # a
 
@@ -41,7 +40,6 @@ else:
     print(f"USD: ${bill / 4100:.2f}")
     print("Thank You!!!\n")
 
-=======
 print("\nProblem9\n")
 # a
 
@@ -84,5 +82,4 @@ else:
     print(f"USD: ${bill / 4100:.2f}")
     print("Thank You!!!\n")
 
->>>>>>> 47685c3ed1b75f33a350377b2132fd9a5cb95e00
 print("")

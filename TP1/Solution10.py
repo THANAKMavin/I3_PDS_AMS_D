@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 print("\nProblem10\n")
 # a
 def is_prime(n):
@@ -49,7 +49,7 @@ for n in range(4, 10001, 2):
         break
 
 print("Goldbach holds for every even number from 4 to 10000:", result)
-=======
+
 print("\nProblem10\n")
 # a
 def is_prime(n):
@@ -100,5 +100,5 @@ for n in range(4, 10001, 2):
         break
 
 print("Goldbach holds for every even number from 4 to 10000:", result)
->>>>>>> 47685c3ed1b75f33a350377b2132fd9a5cb95e00
+
 print("\n")

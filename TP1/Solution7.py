@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 print("\nProblem7")
 # a Make 3 functions
 def digit_sum(n):
@@ -32,7 +32,7 @@ for n in range(10, 1000):
         count+=1
 print("Palindomes from 10 to 999:", count) 
 print("")
-=======
+
 print("\nProblem7")
 # a Make 3 functions
 def digit_sum(n):
@@ -66,4 +66,4 @@ for n in range(10, 1000):
         count+=1
 print("Palindomes from 10 to 999:", count) 
 print("")
->>>>>>> 47685c3ed1b75f33a350377b2132fd9a5cb95e00
+

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 print("\nProblem6\n")
 
 def is_leap_year(year):
@@ -29,7 +28,7 @@ for y in range(2000, 2101):
         leap_count += 1
 
 print("Leap years from 2000 to 2100:", leap_count)
-=======
+
 print("\nProblem6\n")
 
 def is_leap_year(year):
@@ -60,5 +59,4 @@ for y in range(2000, 2101):
         leap_count += 1
 
 print("Leap years from 2000 to 2100:", leap_count)
->>>>>>> 47685c3ed1b75f33a350377b2132fd9a5cb95e00
-    
+   
